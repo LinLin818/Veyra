@@ -1,12 +1,28 @@
-export function NavBar() {
-    return (
-        <nav className="flex gap-6 p-4">
+import { NavLink } from "react-router-dom";
 
-            <a href="/Your_Closet" className="hover:text-blue-600 font-medium ">
-                Closet
-            </a>
-          <a href ="/Sets" className="hover:text-blue-600 font-medium"> Sets </a>
-          <a href = "/Saved" className="hover:text-blue-600 font-medium">Saved</a>
-        </nav>
-    )
+export function NavBar() {
+  return (
+    <nav className="flex gap-6 p-4">
+      <NavLink
+        to="/closet"
+        className="hover:text-blue-600 font-medium"
+      >
+        Closet
+      </NavLink>
+
+      <NavLink
+        to="/stylist"
+        className="hover:text-blue-600 font-medium"
+      >
+        AI Stylist
+      </NavLink>
+
+      <NavLink
+        to="/saved"
+        className="hover:text-blue-600 font-medium"
+      >
+        Saved
+      </NavLink>
+    </nav>
+  );
 }
